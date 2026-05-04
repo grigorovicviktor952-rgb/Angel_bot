@@ -5,7 +5,7 @@ from aiogram.types import Message
 import asyncio
 
 # Токен вашого бота
-TOKEN = "YOUR_BOT_TOKEN"
+TOKEN = "8667028690:AAG5ks9Wm5T_sUKKwU0CgRAEz9zZwQCgJv8"
 
 # Ініціалізація бота і диспетчера
 bot = Bot(token=TOKEN)
